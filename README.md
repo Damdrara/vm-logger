@@ -21,8 +21,7 @@ Reference the library from your userscript:
 
 ```javascript
 // @grant        GM_xmlhttpRequest
-// @connect      127.0.0.1
-// @require      https://cdn.jsdelivr.net/gh/damdrara/vm-logger@main/dist/logger.js
+// @require      https://cdn.jsdelivr.net/gh/damdrara/vm-logger@main/dist/vm-logger.js
 ```
 
 Create a logger:
@@ -78,6 +77,5 @@ Infrastructure-specific fields (project, environment, host, log source, etc.) ar
 ## Requirements
 
 - Violentmonkey or Tampermonkey
-- `GM_info`
 - `GM_xmlhttpRequest`
 - A compatible HTTP log relay
